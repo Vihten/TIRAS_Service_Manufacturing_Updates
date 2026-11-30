@@ -1,29 +1,29 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v1.0.137",
-  "html_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/tag/v1.0.137",
-  "body": "- Діагностика без картриджа більше не зупиняється на перевірці рідини: перевіряються всі навантаження, крім нагрівача й картриджа, і застосунок пише чому.\n- Діагностика чекає, доки прилад завершить перевірку картриджа, а не зупиняється без пояснень.\n- Плату можна відкрити будь-коли: під час прогону, після зупинки чи помилки.\n- Платку нагрівача показано біля X3, з двома окремими проводами до її контактів.\n- Serial Mod у налаштуваннях тепер перемикач, що показує поточний стан приладу.\n- Стрілки перевірки джойстика йдуть у тому ж порядку, що й на екрані приладу.\n",
+  "tag_name": "v1.0.138",
+  "html_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/tag/v1.0.138",
+  "body": "- Пристрій з новішою бета-прошивкою більше не показує оновлення до старішої версії.\n- Проводи між платами показано кожен своїм кольором і номером, а під платою є перелік контактів обох кінців.\n- Доріжки зворотного боку плати показано блідіше, щоб не плутати їх із верхніми.\n- Симуляція нагріву показує крок за кроком напругу над кожною точкою плати.\n- На нагрівач і картридж теж можна подати живлення з плати, і воно тримається до кнопки Стоп (потрібна нова прошивка).\n- Виправлено утримання зумера й світлодіодів (потрібна нова прошивка).\n",
   "assets": [
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.137-payload.7z",
-      "size": 38008799,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.137/TIRAS-Service-Manufacturing-1.0.137-payload.7z"
+      "name": "TIRAS-Service-Manufacturing-1.0.138-payload.7z",
+      "size": 38017731,
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.138/TIRAS-Service-Manufacturing-1.0.138-payload.7z"
     },
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.137-Online-Setup-x64.exe",
-      "size": 2443791,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.137/TIRAS-Service-Manufacturing-1.0.137-Online-Setup-x64.exe"
+      "name": "TIRAS-Service-Manufacturing-1.0.138-Online-Setup-x64.exe",
+      "size": 2443789,
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.138/TIRAS-Service-Manufacturing-1.0.138-Online-Setup-x64.exe"
     },
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.137-windows-x64.update.json",
+      "name": "TIRAS-Service-Manufacturing-1.0.138-windows-x64.update.json",
       "size": 250,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.137/TIRAS-Service-Manufacturing-1.0.137-windows-x64.update.json"
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.138/TIRAS-Service-Manufacturing-1.0.138-windows-x64.update.json"
     },
     {
       "name": "SHA256SUMS.txt",
       "size": 362,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.137/SHA256SUMS.txt"
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.138/SHA256SUMS.txt"
     }
   ]
 }
