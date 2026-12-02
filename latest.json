@@ -1,29 +1,29 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v1.0.140",
-  "html_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/tag/v1.0.140",
-  "body": "- Сенсор картриджа перевіряється перед сенсором чаші.\n- Наявність рідини більше не показується помилкою, коли рідина є.\n- Програма не підвисає під час діагностики з відкритою платою.\n- Біла рамка на плитці зникає після закриття панелі.\n- Програма зберігає журнал роботи трьох останніх запусків.\n- Нова бета-прошивка 0.1.835b встановлюється автоматично.\n",
+  "tag_name": "v1.0.141",
+  "html_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/tag/v1.0.141",
+  "body": "- Оновлення програми більше не зупиняється помилкою доступу до esptool.exe.\n- Програма підключається лише до контролерів пристроїв TIRAS і не чіпає інші USB-пристрої.\n",
   "assets": [
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.140-payload.7z",
-      "size": 38045725,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.140/TIRAS-Service-Manufacturing-1.0.140-payload.7z"
+      "name": "TIRAS-Service-Manufacturing-1.0.141-payload.7z",
+      "size": 38046141,
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.141/TIRAS-Service-Manufacturing-1.0.141-payload.7z"
     },
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.140-Online-Setup-x64.exe",
-      "size": 2443790,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.140/TIRAS-Service-Manufacturing-1.0.140-Online-Setup-x64.exe"
+      "name": "TIRAS-Service-Manufacturing-1.0.141-Online-Setup-x64.exe",
+      "size": 2444133,
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.141/TIRAS-Service-Manufacturing-1.0.141-Online-Setup-x64.exe"
     },
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.140-windows-x64.update.json",
+      "name": "TIRAS-Service-Manufacturing-1.0.141-windows-x64.update.json",
       "size": 250,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.140/TIRAS-Service-Manufacturing-1.0.140-windows-x64.update.json"
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.141/TIRAS-Service-Manufacturing-1.0.141-windows-x64.update.json"
     },
     {
       "name": "SHA256SUMS.txt",
       "size": 362,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.140/SHA256SUMS.txt"
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.141/SHA256SUMS.txt"
     }
   ]
 }
