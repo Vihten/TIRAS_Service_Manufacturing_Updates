@@ -1,29 +1,29 @@
 {
   "draft": false,
   "prerelease": false,
-  "tag_name": "v1.0.143",
-  "html_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/tag/v1.0.143",
-  "body": "- Якщо пристрій зник з USB під час розпізнавання, програма прямо про це повідомляє.\n- Після повторного підключення робота продовжується сама.\n",
+  "tag_name": "v1.0.144",
+  "html_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/tag/v1.0.144",
+  "body": "- Smoke Tester проходить повну діагностику перед завершенням: кнопки, індикатори, батарея, картридж.\n- Результат кожної перевірки показується на зображенні плати.\n- У пристрій записується захищений регіон UA, якщо його прошивка це підтримує.\n- Для запису регіону потрібен файл ключа на робочому місці.\n",
   "assets": [
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.143-payload.7z",
-      "size": 38048173,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.143/TIRAS-Service-Manufacturing-1.0.143-payload.7z"
+      "name": "TIRAS-Service-Manufacturing-1.0.144-payload.7z",
+      "size": 39836062,
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.144/TIRAS-Service-Manufacturing-1.0.144-payload.7z"
     },
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.143-Online-Setup-x64.exe",
-      "size": 2444182,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.143/TIRAS-Service-Manufacturing-1.0.143-Online-Setup-x64.exe"
+      "name": "TIRAS-Service-Manufacturing-1.0.144-Online-Setup-x64.exe",
+      "size": 2444068,
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.144/TIRAS-Service-Manufacturing-1.0.144-Online-Setup-x64.exe"
     },
     {
-      "name": "TIRAS-Service-Manufacturing-1.0.143-windows-x64.update.json",
+      "name": "TIRAS-Service-Manufacturing-1.0.144-windows-x64.update.json",
       "size": 250,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.143/TIRAS-Service-Manufacturing-1.0.143-windows-x64.update.json"
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.144/TIRAS-Service-Manufacturing-1.0.144-windows-x64.update.json"
     },
     {
       "name": "SHA256SUMS.txt",
       "size": 362,
-      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.143/SHA256SUMS.txt"
+      "browser_download_url": "https://github.com/Vihten/TIRAS_Service_Manufacturing_Updates/releases/download/v1.0.144/SHA256SUMS.txt"
     }
   ]
 }
