@@ -1,0 +1,3 @@
+2f31a3f9703616f967f05b48b076f74ece7f3a1163d9c924d05d9b233d28d789  TIRAS-Service-Manufacturing-1.0.152-Online-Setup-x64.exe
+8ae372098dae2dd24e80447ce7b52d8bae279902540366c5ebf509f1e713d7e8  TIRAS-Service-Manufacturing-1.0.152-payload.7z
+be69592b330b432b1f8f845c249f134e4ef56848f795c5fcc425e9a766dc8354  TIRAS-Service-Manufacturing-1.0.152-windows-x64.update.json
